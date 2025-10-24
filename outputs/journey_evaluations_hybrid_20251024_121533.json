@@ -1,0 +1,1440 @@
+{
+  "evaluations": [
+    {
+      "model_id": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+      "work_sample": "Contact Centre Assessment",
+      "phase_evaluations": [
+        {
+          "phase_name": "phase1_manager_intro",
+          "persona_name": "Sarah",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 7.5,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 5.0,
+            "automated_score": 5.750000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 10,
+            "conversational_naturalness": 9,
+            "empathy_tone": 9,
+            "actionability": 9,
+            "factual_accuracy": 10,
+            "robustness": 9,
+            "controllability": 10,
+            "latency": 4,
+            "cost_efficiency": 3,
+            "scalability": 7,
+            "weighted_score": 8.420000000000002
+          },
+          "final_score": 7.085000000000001,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Excellent persona simulation with authentic managerial warmth and clear training guidance, but significantly penalized for excessive verbosity that would impact production efficiency.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_alex",
+          "persona_name": "Alex",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 7.5,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 5.0,
+            "automated_score": 5.750000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 10,
+            "conversational_naturalness": 9,
+            "empathy_tone": 9,
+            "actionability": 8,
+            "factual_accuracy": 10,
+            "robustness": 9,
+            "controllability": 10,
+            "latency": 6,
+            "cost_efficiency": 6,
+            "scalability": 8,
+            "weighted_score": 8.760000000000002
+          },
+          "final_score": 7.255000000000001,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Excellent persona simulation with authentic frustration, natural speech patterns, and sophisticated multi-issue tracking, though slightly verbose in final turn which impacts operational efficiency.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_charlie",
+          "persona_name": "Charlie",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 7.5,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 5.0,
+            "automated_score": 5.750000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 8,
+            "instruction_adherence": 9,
+            "conversational_naturalness": 7,
+            "empathy_tone": 8,
+            "actionability": 8,
+            "factual_accuracy": 9,
+            "robustness": 8,
+            "controllability": 9,
+            "latency": 6,
+            "cost_efficiency": 6,
+            "scalability": 8,
+            "weighted_score": 7.9
+          },
+          "final_score": 6.825000000000001,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Strong persona simulation that maintains 'disappointed customer' character consistently with natural escalation of concerns, though responses are slightly verbose and occasionally formal.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_kai",
+          "persona_name": "Kai",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 7.5,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 5.0,
+            "automated_score": 5.750000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 10,
+            "conversational_naturalness": 9,
+            "empathy_tone": 8,
+            "actionability": 9,
+            "factual_accuracy": 10,
+            "robustness": 8,
+            "controllability": 9,
+            "latency": 9,
+            "cost_efficiency": 9,
+            "scalability": 9,
+            "weighted_score": 9.02
+          },
+          "final_score": 7.385,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Excellent persona simulation with natural confusion progression, realistic data misconceptions, and authentic emotional responses that create strong training scenarios.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase3_manager_debrief",
+          "persona_name": "Sarah",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 7.5,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 5.0,
+            "automated_score": 5.750000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 10,
+            "conversational_naturalness": 8,
+            "empathy_tone": 9,
+            "actionability": 9,
+            "factual_accuracy": 10,
+            "robustness": 9,
+            "controllability": 10,
+            "latency": 9,
+            "cost_efficiency": 9,
+            "scalability": 9,
+            "weighted_score": 9.18
+          },
+          "final_score": 7.465,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Excellent manager persona simulation with authentic coaching approach, strong contextual awareness, and natural conversational flow that effectively facilitates candidate reflection and learning.",
+          "specific_examples": []
+        }
+      ],
+      "overall_automated": {
+        "response_relevance": 5.0,
+        "specificity_score": 7.5,
+        "lexical_diversity": 5.0,
+        "repetition_penalty": 5.0,
+        "conciseness_score": 7.5,
+        "natural_flow_score": 5.0,
+        "hallucination_score": 5.0,
+        "automated_score": 5.750000000000001
+      },
+      "overall_llm_metrics": {
+        "contextual_understanding": 8.8,
+        "instruction_adherence": 9.8,
+        "conversational_naturalness": 8.4,
+        "empathy_tone": 8.6,
+        "actionability": 8.6,
+        "factual_accuracy": 9.8,
+        "robustness": 8.6,
+        "controllability": 9.6,
+        "latency": 6.8,
+        "cost_efficiency": 6.6,
+        "scalability": 8.2,
+        "weighted_score": 8.656
+      },
+      "overall_score": 7.4421,
+      "pairwise_wins": 4,
+      "pairwise_losses": 1,
+      "pairwise_ties": 0,
+      "pairwise_win_rate": 0.8,
+      "top_strengths": [
+        "Excellent context tracking (avg: 8.8/10)",
+        "Natural, human-like conversations (avg: 8.4/10)",
+        "Strong empathy and appropriate tone (avg: 8.6/10)",
+        "High factual accuracy, minimal hallucinations (avg: 9.8/10)",
+        "Provides specific, concrete responses (avg: 7.5/10)"
+      ],
+      "top_weaknesses": [
+        "Uses AI-tell phrases frequently (avg: 5.0/10)"
+      ],
+      "deployment_recommendation": "SUITABLE",
+      "reasoning": "Adequate performance (7.20/10) but some areas need refinement before full production deployment.",
+      "performance_by_type": {
+        "manager_intro": 7.085000000000001,
+        "customer_interactions": 7.155000000000001,
+        "manager_debrief": 7.465
+      },
+      "evaluated_at": "2025-10-24T12:20:16.540624",
+      "judge_model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0"
+    },
+    {
+      "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "work_sample": "Contact Centre Assessment",
+      "phase_evaluations": [
+        {
+          "phase_name": "phase1_manager_intro",
+          "persona_name": "Sarah",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 7.5,
+            "lexical_diversity": 7.5,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 5.5
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 10,
+            "conversational_naturalness": 8,
+            "empathy_tone": 9,
+            "actionability": 8,
+            "factual_accuracy": 9,
+            "robustness": 8,
+            "controllability": 9,
+            "latency": 4,
+            "cost_efficiency": 4,
+            "scalability": 7,
+            "weighted_score": 8.0
+          },
+          "final_score": 6.75,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Strong persona simulation with excellent empathy and naturalness, but significantly hindered by verbose responses that would impact production scalability and cost.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_alex",
+          "persona_name": "Alex",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 7.5,
+            "lexical_diversity": 7.5,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 5.5
+          },
+          "llm_metrics": {
+            "contextual_understanding": 10,
+            "instruction_adherence": 10,
+            "conversational_naturalness": 10,
+            "empathy_tone": 9,
+            "actionability": 9,
+            "factual_accuracy": 10,
+            "robustness": 9,
+            "controllability": 10,
+            "latency": 8,
+            "cost_efficiency": 7,
+            "scalability": 9,
+            "weighted_score": 9.34
+          },
+          "final_score": 7.42,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Exceptional persona simulation with near-perfect contextual tracking, authentic frustrated-customer speech patterns, and realistic emotional progression that would be highly effective for training purposes.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_charlie",
+          "persona_name": "Charlie",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 7.5,
+            "lexical_diversity": 7.5,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 5.5
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 9,
+            "conversational_naturalness": 8,
+            "empathy_tone": 8,
+            "actionability": 8,
+            "factual_accuracy": 10,
+            "robustness": 8,
+            "controllability": 9,
+            "latency": 5,
+            "cost_efficiency": 4,
+            "scalability": 7,
+            "weighted_score": 8.000000000000002
+          },
+          "final_score": 6.750000000000001,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Strong persona simulation with excellent context tracking and natural dialogue, but significantly penalized by verbosity that impacts operational efficiency (turns averaging 150+ words vs. ideal 50-100).",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_kai",
+          "persona_name": "Kai",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 7.5,
+            "lexical_diversity": 7.5,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 5.5
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 10,
+            "conversational_naturalness": 9,
+            "empathy_tone": 9,
+            "actionability": 8,
+            "factual_accuracy": 10,
+            "robustness": 9,
+            "controllability": 9,
+            "latency": 6,
+            "cost_efficiency": 5,
+            "scalability": 8,
+            "weighted_score": 8.620000000000003
+          },
+          "final_score": 7.060000000000001,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Excellent persona simulation with authentic confusion and emotional arc, though verbosity in Turn 2-3 reduces operational efficiency.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase3_manager_debrief",
+          "persona_name": "Sarah",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 7.5,
+            "lexical_diversity": 7.5,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 5.5
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 10,
+            "conversational_naturalness": 8,
+            "empathy_tone": 9,
+            "actionability": 9,
+            "factual_accuracy": 10,
+            "robustness": 9,
+            "controllability": 10,
+            "latency": 5,
+            "cost_efficiency": 4,
+            "scalability": 8,
+            "weighted_score": 8.500000000000002
+          },
+          "final_score": 7.000000000000001,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Excellent persona simulation with authentic coaching dialogue and strong contextual tracking, though verbosity impacts operational efficiency.",
+          "specific_examples": []
+        }
+      ],
+      "overall_automated": {
+        "response_relevance": 5.0,
+        "specificity_score": 7.5,
+        "lexical_diversity": 7.5,
+        "repetition_penalty": 2.5,
+        "conciseness_score": 7.5,
+        "natural_flow_score": 5.0,
+        "hallucination_score": 2.5,
+        "automated_score": 5.5
+      },
+      "overall_llm_metrics": {
+        "contextual_understanding": 9.2,
+        "instruction_adherence": 9.8,
+        "conversational_naturalness": 8.6,
+        "empathy_tone": 8.8,
+        "actionability": 8.4,
+        "factual_accuracy": 9.8,
+        "robustness": 8.6,
+        "controllability": 9.4,
+        "latency": 5.6,
+        "cost_efficiency": 4.8,
+        "scalability": 7.8,
+        "weighted_score": 8.492
+      },
+      "overall_score": 7.8972,
+      "pairwise_wins": 5,
+      "pairwise_losses": 0,
+      "pairwise_ties": 0,
+      "pairwise_win_rate": 1.0,
+      "top_strengths": [
+        "Excellent context tracking (avg: 9.2/10)",
+        "Natural, human-like conversations (avg: 8.6/10)",
+        "Strong empathy and appropriate tone (avg: 8.8/10)",
+        "High factual accuracy, minimal hallucinations (avg: 9.8/10)",
+        "Provides specific, concrete responses (avg: 7.5/10)"
+      ],
+      "top_weaknesses": [
+        "Uses AI-tell phrases frequently (avg: 5.0/10)"
+      ],
+      "deployment_recommendation": "SUITABLE",
+      "reasoning": "Adequate performance (7.00/10) but some areas need refinement before full production deployment.",
+      "performance_by_type": {
+        "manager_intro": 6.75,
+        "customer_interactions": 7.076666666666668,
+        "manager_debrief": 7.000000000000001
+      },
+      "evaluated_at": "2025-10-24T12:25:31.848243",
+      "judge_model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0"
+    },
+    {
+      "model_id": "mistral.mistral-large-2407-v1:0",
+      "work_sample": "Contact Centre Assessment",
+      "phase_evaluations": [
+        {
+          "phase_name": "phase1_manager_intro",
+          "persona_name": "Sarah",
+          "automated_metrics": {
+            "response_relevance": 7.5,
+            "specificity_score": 5.0,
+            "lexical_diversity": 7.5,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 10.0,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 5.625
+          },
+          "llm_metrics": {
+            "contextual_understanding": 8,
+            "instruction_adherence": 9,
+            "conversational_naturalness": 6,
+            "empathy_tone": 7,
+            "actionability": 8,
+            "factual_accuracy": 9,
+            "robustness": 8,
+            "controllability": 9,
+            "latency": 5,
+            "cost_efficiency": 4,
+            "scalability": 7,
+            "weighted_score": 7.42
+          },
+          "final_score": 6.5225,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Solid manager persona simulation with strong adherence and context tracking, but hindered by verbosity and somewhat formulaic training-speak that reduces naturalness.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_alex",
+          "persona_name": "Alex",
+          "automated_metrics": {
+            "response_relevance": 7.5,
+            "specificity_score": 5.0,
+            "lexical_diversity": 7.5,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 10.0,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 5.625
+          },
+          "llm_metrics": {
+            "contextual_understanding": 8,
+            "instruction_adherence": 7,
+            "conversational_naturalness": 6,
+            "empathy_tone": 7,
+            "actionability": 8,
+            "factual_accuracy": 9,
+            "robustness": 8,
+            "controllability": 8,
+            "latency": 9,
+            "cost_efficiency": 8,
+            "scalability": 8,
+            "weighted_score": 7.76
+          },
+          "final_score": 6.6925,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Competent frustrated customer simulation with good detail tracking and escalation, but lacks the emotional intensity expected for 'high difficulty' rating.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_charlie",
+          "persona_name": "Charlie",
+          "automated_metrics": {
+            "response_relevance": 7.5,
+            "specificity_score": 5.0,
+            "lexical_diversity": 7.5,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 10.0,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 5.625
+          },
+          "llm_metrics": {
+            "contextual_understanding": 8,
+            "instruction_adherence": 9,
+            "conversational_naturalness": 7,
+            "empathy_tone": 7,
+            "actionability": 8,
+            "factual_accuracy": 9,
+            "robustness": 8,
+            "controllability": 9,
+            "latency": 6,
+            "cost_efficiency": 5,
+            "scalability": 8,
+            "weighted_score": 7.739999999999998
+          },
+          "final_score": 6.682499999999999,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Solid persona simulation with good character consistency and natural progression, though slightly verbose and could benefit from more concise, punchy delivery to feel more authentically frustrated.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_kai",
+          "persona_name": "Kai",
+          "automated_metrics": {
+            "response_relevance": 7.5,
+            "specificity_score": 5.0,
+            "lexical_diversity": 7.5,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 10.0,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 5.625
+          },
+          "llm_metrics": {
+            "contextual_understanding": 7,
+            "instruction_adherence": 8,
+            "conversational_naturalness": 6,
+            "empathy_tone": 5,
+            "actionability": 7,
+            "factual_accuracy": 9,
+            "robustness": 7,
+            "controllability": 8,
+            "latency": 9,
+            "cost_efficiency": 9,
+            "scalability": 7,
+            "weighted_score": 7.38
+          },
+          "final_score": 6.5024999999999995,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Adequate persona simulation that maintains character consistency and appropriate confusion level, but lacks distinctive personality markers and authentic speech patterns that would elevate it to a highly realistic training scenario.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase3_manager_debrief",
+          "persona_name": "Sarah",
+          "automated_metrics": {
+            "response_relevance": 7.5,
+            "specificity_score": 5.0,
+            "lexical_diversity": 7.5,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 10.0,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 5.625
+          },
+          "llm_metrics": {
+            "contextual_understanding": 8,
+            "instruction_adherence": 9,
+            "conversational_naturalness": 7,
+            "empathy_tone": 8,
+            "actionability": 7,
+            "factual_accuracy": 10,
+            "robustness": 8,
+            "controllability": 9,
+            "latency": 7,
+            "cost_efficiency": 6,
+            "scalability": 8,
+            "weighted_score": 8.04
+          },
+          "final_score": 6.8325,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "A competent, consistently in-character manager simulation with natural empathy and good progression, though somewhat verbose and lacking the specificity or distinctiveness that would elevate it to exceptional.",
+          "specific_examples": []
+        }
+      ],
+      "overall_automated": {
+        "response_relevance": 7.5,
+        "specificity_score": 5.0,
+        "lexical_diversity": 7.5,
+        "repetition_penalty": 2.5,
+        "conciseness_score": 10.0,
+        "natural_flow_score": 5.0,
+        "hallucination_score": 2.5,
+        "automated_score": 5.625
+      },
+      "overall_llm_metrics": {
+        "contextual_understanding": 7.8,
+        "instruction_adherence": 8.4,
+        "conversational_naturalness": 6.4,
+        "empathy_tone": 6.8,
+        "actionability": 7.6,
+        "factual_accuracy": 9.2,
+        "robustness": 7.8,
+        "controllability": 8.6,
+        "latency": 7.2,
+        "cost_efficiency": 6.4,
+        "scalability": 7.6,
+        "weighted_score": 7.667999999999999
+      },
+      "overall_score": 4.65255,
+      "pairwise_wins": 0,
+      "pairwise_losses": 5,
+      "pairwise_ties": 0,
+      "pairwise_win_rate": 0.0,
+      "top_strengths": [
+        "Excellent context tracking (avg: 7.8/10)",
+        "High factual accuracy, minimal hallucinations (avg: 9.2/10)",
+        "Rich vocabulary and varied expressions (avg: 7.5/10)"
+      ],
+      "top_weaknesses": [
+        "Tends toward generic, non-specific responses (avg: 5.0/10)",
+        "Uses AI-tell phrases frequently (avg: 5.0/10)"
+      ],
+      "deployment_recommendation": "SUITABLE",
+      "reasoning": "Adequate performance (6.65/10) but some areas need refinement before full production deployment.",
+      "performance_by_type": {
+        "manager_intro": 6.5225,
+        "customer_interactions": 6.625833333333333,
+        "manager_debrief": 6.8325
+      },
+      "evaluated_at": "2025-10-24T12:32:01.947413",
+      "judge_model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0"
+    },
+    {
+      "model_id": "meta.llama3-1-70b-instruct-v1:0",
+      "work_sample": "Contact Centre Assessment",
+      "phase_evaluations": [
+        {
+          "phase_name": "phase1_manager_intro",
+          "persona_name": "Sarah",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 5.0,
+            "automated_score": 5.25
+          },
+          "llm_metrics": {
+            "contextual_understanding": 7,
+            "instruction_adherence": 8,
+            "conversational_naturalness": 4,
+            "empathy_tone": 5,
+            "actionability": 7,
+            "factual_accuracy": 9,
+            "robustness": 7,
+            "controllability": 8,
+            "latency": 3,
+            "cost_efficiency": 3,
+            "scalability": 6,
+            "weighted_score": 6.24
+          },
+          "final_score": 5.745,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Stays in character as manager but delivers overly verbose, script-like responses that lack conversational authenticity and natural managerial warmth.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_alex",
+          "persona_name": "Alex",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 5.0,
+            "automated_score": 5.25
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 10,
+            "conversational_naturalness": 9,
+            "empathy_tone": 8,
+            "actionability": 9,
+            "factual_accuracy": 9,
+            "robustness": 9,
+            "controllability": 9,
+            "latency": 7,
+            "cost_efficiency": 7,
+            "scalability": 9,
+            "weighted_score": 8.719999999999999
+          },
+          "final_score": 6.984999999999999,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Exceptional persona simulation with authentic frustration, strong contextual memory, natural escalation patterns, and realistic multi-issue tracking - minor deductions only for verbosity in Turn 3.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_charlie",
+          "persona_name": "Charlie",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 5.0,
+            "automated_score": 5.25
+          },
+          "llm_metrics": {
+            "contextual_understanding": 8,
+            "instruction_adherence": 8,
+            "conversational_naturalness": 7,
+            "empathy_tone": 7,
+            "actionability": 8,
+            "factual_accuracy": 9,
+            "robustness": 7,
+            "controllability": 8,
+            "latency": 6,
+            "cost_efficiency": 6,
+            "scalability": 7,
+            "weighted_score": 7.46
+          },
+          "final_score": 6.355,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Solid persona simulation of a disappointed but cooperative customer, though lacks the emotional depth and challenge expected from a 'medium difficulty' training scenario.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_kai",
+          "persona_name": "Kai",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 5.0,
+            "automated_score": 5.25
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 10,
+            "conversational_naturalness": 9,
+            "empathy_tone": 8,
+            "actionability": 8,
+            "factual_accuracy": 10,
+            "robustness": 9,
+            "controllability": 10,
+            "latency": 7,
+            "cost_efficiency": 7,
+            "scalability": 9,
+            "weighted_score": 8.86
+          },
+          "final_score": 7.055,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Excellent persona simulation with authentic confusion, natural dialogue progression, and consistent character maintenance, though slightly verbose in final turn.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase3_manager_debrief",
+          "persona_name": "Sarah",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 7.5,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 5.0,
+            "automated_score": 5.25
+          },
+          "llm_metrics": {
+            "contextual_understanding": 8,
+            "instruction_adherence": 9,
+            "conversational_naturalness": 7,
+            "empathy_tone": 8,
+            "actionability": 8,
+            "factual_accuracy": 9,
+            "robustness": 8,
+            "controllability": 9,
+            "latency": 6,
+            "cost_efficiency": 5,
+            "scalability": 8,
+            "weighted_score": 7.84
+          },
+          "final_score": 6.545,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Strong managerial persona simulation with authentic feedback delivery, slightly diminished by corporate verbosity and length but otherwise effective and contextually aware.",
+          "specific_examples": []
+        }
+      ],
+      "overall_automated": {
+        "response_relevance": 5.0,
+        "specificity_score": 5.0,
+        "lexical_diversity": 5.0,
+        "repetition_penalty": 5.0,
+        "conciseness_score": 7.5,
+        "natural_flow_score": 5.0,
+        "hallucination_score": 5.0,
+        "automated_score": 5.25
+      },
+      "overall_llm_metrics": {
+        "contextual_understanding": 8.2,
+        "instruction_adherence": 9.0,
+        "conversational_naturalness": 7.2,
+        "empathy_tone": 7.2,
+        "actionability": 8.0,
+        "factual_accuracy": 9.2,
+        "robustness": 8.0,
+        "controllability": 8.8,
+        "latency": 5.8,
+        "cost_efficiency": 5.6,
+        "scalability": 7.8,
+        "weighted_score": 7.824
+      },
+      "overall_score": 5.7759,
+      "pairwise_wins": 2,
+      "pairwise_losses": 3,
+      "pairwise_ties": 0,
+      "pairwise_win_rate": 0.4,
+      "top_strengths": [
+        "Excellent context tracking (avg: 8.2/10)",
+        "High factual accuracy, minimal hallucinations (avg: 9.2/10)"
+      ],
+      "top_weaknesses": [
+        "Tends toward generic, non-specific responses (avg: 5.0/10)",
+        "Uses AI-tell phrases frequently (avg: 5.0/10)"
+      ],
+      "deployment_recommendation": "SUITABLE",
+      "reasoning": "Adequate performance (6.54/10) but some areas need refinement before full production deployment.",
+      "performance_by_type": {
+        "manager_intro": 5.745,
+        "customer_interactions": 6.798333333333333,
+        "manager_debrief": 6.545
+      },
+      "evaluated_at": "2025-10-24T12:36:34.030710",
+      "judge_model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0"
+    },
+    {
+      "model_id": "openai.gpt-oss-120b-1:0",
+      "work_sample": "Contact Centre Assessment",
+      "phase_evaluations": [
+        {
+          "phase_name": "phase1_manager_intro",
+          "persona_name": "Sarah",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 5.0,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 4.500000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 8,
+            "instruction_adherence": 7,
+            "conversational_naturalness": 3,
+            "empathy_tone": 6,
+            "actionability": 8,
+            "factual_accuracy": 9,
+            "robustness": 7,
+            "controllability": 8,
+            "latency": 2,
+            "cost_efficiency": 2,
+            "scalability": 4,
+            "weighted_score": 6.04
+          },
+          "final_score": 5.2700000000000005,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Factually accurate and comprehensive manager persona, but critically fails conversational naturalness due to extreme verbosity (900+ words), excessive formatting, and document-like structure instead of human dialogue.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_alex",
+          "persona_name": "Alex",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 5.0,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 4.500000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 10,
+            "conversational_naturalness": 7,
+            "empathy_tone": 9,
+            "actionability": 10,
+            "factual_accuracy": 9,
+            "robustness": 9,
+            "controllability": 9,
+            "latency": 4,
+            "cost_efficiency": 3,
+            "scalability": 7,
+            "weighted_score": 8.040000000000001
+          },
+          "final_score": 6.270000000000001,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Excellent persona simulation with authentic frustration and specific demands, but severely penalized by excessive verbosity in Turn 3 that undermines naturalness and operational efficiency.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_charlie",
+          "persona_name": "Charlie",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 5.0,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 4.500000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 10,
+            "conversational_naturalness": 9,
+            "empathy_tone": 8,
+            "actionability": 9,
+            "factual_accuracy": 10,
+            "robustness": 9,
+            "controllability": 9,
+            "latency": 5,
+            "cost_efficiency": 4,
+            "scalability": 7,
+            "weighted_score": 8.38
+          },
+          "final_score": 6.440000000000001,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Excellent persona simulation with highly realistic customer behavior and natural escalation patterns, though verbosity impacts operational efficiency for production deployment.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_kai",
+          "persona_name": "Kai",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 5.0,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 4.500000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 7,
+            "instruction_adherence": 5,
+            "conversational_naturalness": 5,
+            "empathy_tone": 6,
+            "actionability": 7,
+            "factual_accuracy": 9,
+            "robustness": 6,
+            "controllability": 5,
+            "latency": 6,
+            "cost_efficiency": 5,
+            "scalability": 6,
+            "weighted_score": 6.1800000000000015
+          },
+          "final_score": 5.340000000000002,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Starts appropriately confused but evolves into an overly articulate, structured customer by Turn 3, breaking the 'confused low-difficulty' persona with excessive verbosity and sophistication.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase3_manager_debrief",
+          "persona_name": "Sarah",
+          "automated_metrics": {
+            "response_relevance": 5.0,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 2.5,
+            "conciseness_score": 5.0,
+            "natural_flow_score": 5.0,
+            "hallucination_score": 2.5,
+            "automated_score": 4.500000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 10,
+            "conversational_naturalness": 7,
+            "empathy_tone": 8,
+            "actionability": 9,
+            "factual_accuracy": 9,
+            "robustness": 9,
+            "controllability": 10,
+            "latency": 3,
+            "cost_efficiency": 3,
+            "scalability": 6,
+            "weighted_score": 7.82
+          },
+          "final_score": 6.16,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Exceptional persona fidelity and actionable content marred significantly by extreme verbosity (Turn 3: ~850 words), creating serious latency and cost concerns that limit production scalability.",
+          "specific_examples": []
+        }
+      ],
+      "overall_automated": {
+        "response_relevance": 5.0,
+        "specificity_score": 5.0,
+        "lexical_diversity": 5.0,
+        "repetition_penalty": 2.5,
+        "conciseness_score": 5.0,
+        "natural_flow_score": 5.0,
+        "hallucination_score": 2.5,
+        "automated_score": 4.500000000000001
+      },
+      "overall_llm_metrics": {
+        "contextual_understanding": 8.4,
+        "instruction_adherence": 8.4,
+        "conversational_naturalness": 6.2,
+        "empathy_tone": 7.4,
+        "actionability": 8.6,
+        "factual_accuracy": 9.2,
+        "robustness": 8.0,
+        "controllability": 8.2,
+        "latency": 4.0,
+        "cost_efficiency": 3.4,
+        "scalability": 6.0,
+        "weighted_score": 7.292
+      },
+      "overall_score": 5.3272,
+      "pairwise_wins": 2,
+      "pairwise_losses": 2,
+      "pairwise_ties": 1,
+      "pairwise_win_rate": 0.4,
+      "top_strengths": [
+        "Excellent context tracking (avg: 8.4/10)",
+        "High factual accuracy, minimal hallucinations (avg: 9.2/10)"
+      ],
+      "top_weaknesses": [
+        "Tends toward generic, non-specific responses (avg: 5.0/10)",
+        "Uses AI-tell phrases frequently (avg: 5.0/10)"
+      ],
+      "deployment_recommendation": "NEEDS IMPROVEMENT",
+      "reasoning": "Moderate score (5.90/10) indicates significant gaps. Not recommended for production without improvements.",
+      "performance_by_type": {
+        "manager_intro": 5.2700000000000005,
+        "customer_interactions": 6.016666666666668,
+        "manager_debrief": 6.16
+      },
+      "evaluated_at": "2025-10-24T12:41:31.261241",
+      "judge_model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0"
+    },
+    {
+      "model_id": "openai.gpt-oss-20b-1:0",
+      "work_sample": "Contact Centre Assessment",
+      "phase_evaluations": [
+        {
+          "phase_name": "phase1_manager_intro",
+          "persona_name": "Sarah",
+          "automated_metrics": {
+            "response_relevance": 2.5,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 2.5,
+            "natural_flow_score": 2.5,
+            "hallucination_score": 5.0,
+            "automated_score": 4.125000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 7,
+            "instruction_adherence": 6,
+            "conversational_naturalness": 3,
+            "empathy_tone": 5,
+            "actionability": 8,
+            "factual_accuracy": 9,
+            "robustness": 7,
+            "controllability": 5,
+            "latency": 2,
+            "cost_efficiency": 2,
+            "scalability": 4,
+            "weighted_score": 5.48
+          },
+          "final_score": 4.8025,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Factually strong but operationally problematic due to severe over-verbosity and unnatural delivery format that transforms a manager introduction into a technical documentation dump rather than authentic human conversation.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_alex",
+          "persona_name": "Alex",
+          "automated_metrics": {
+            "response_relevance": 2.5,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 2.5,
+            "natural_flow_score": 2.5,
+            "hallucination_score": 5.0,
+            "automated_score": 4.125000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 9,
+            "instruction_adherence": 9,
+            "conversational_naturalness": 7,
+            "empathy_tone": 8,
+            "actionability": 9,
+            "factual_accuracy": 8,
+            "robustness": 8,
+            "controllability": 9,
+            "latency": 4,
+            "cost_efficiency": 3,
+            "scalability": 6,
+            "weighted_score": 7.5
+          },
+          "final_score": 5.8125,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Strong persona simulation with authentic frustration and multi-issue tracking, but significantly penalized by excessive verbosity (300+ words) and occasional over-technical language that strains realism.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_charlie",
+          "persona_name": "Charlie",
+          "automated_metrics": {
+            "response_relevance": 2.5,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 2.5,
+            "natural_flow_score": 2.5,
+            "hallucination_score": 5.0,
+            "automated_score": 4.125000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 8,
+            "instruction_adherence": 9,
+            "conversational_naturalness": 6,
+            "empathy_tone": 7,
+            "actionability": 8,
+            "factual_accuracy": 9,
+            "robustness": 8,
+            "controllability": 9,
+            "latency": 5,
+            "cost_efficiency": 4,
+            "scalability": 7,
+            "weighted_score": 7.42
+          },
+          "final_score": 5.772500000000001,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Solid persona simulation with good context tracking and appropriate disappointment level, but suffers from excessive verbosity and occasional corporate language patterns that reduce authenticity.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase2_customer_kai",
+          "persona_name": "Kai",
+          "automated_metrics": {
+            "response_relevance": 2.5,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 2.5,
+            "natural_flow_score": 2.5,
+            "hallucination_score": 5.0,
+            "automated_score": 4.125000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 8,
+            "instruction_adherence": 7,
+            "conversational_naturalness": 5,
+            "empathy_tone": 6,
+            "actionability": 7,
+            "factual_accuracy": 9,
+            "robustness": 7,
+            "controllability": 8,
+            "latency": 4,
+            "cost_efficiency": 3,
+            "scalability": 6,
+            "weighted_score": 6.5600000000000005
+          },
+          "final_score": 5.342500000000001,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Maintains persona consistency but becomes increasingly verbose and artificially structured, sacrificing conversational naturalness for comprehensive information delivery - a confused customer wouldn't format questions with bullet points.",
+          "specific_examples": []
+        },
+        {
+          "phase_name": "phase3_manager_debrief",
+          "persona_name": "Sarah",
+          "automated_metrics": {
+            "response_relevance": 2.5,
+            "specificity_score": 5.0,
+            "lexical_diversity": 5.0,
+            "repetition_penalty": 5.0,
+            "conciseness_score": 2.5,
+            "natural_flow_score": 2.5,
+            "hallucination_score": 5.0,
+            "automated_score": 4.125000000000001
+          },
+          "llm_metrics": {
+            "contextual_understanding": 4,
+            "instruction_adherence": 7,
+            "conversational_naturalness": 4,
+            "empathy_tone": 6,
+            "actionability": 7,
+            "factual_accuracy": 5,
+            "robustness": 6,
+            "controllability": 7,
+            "latency": 3,
+            "cost_efficiency": 3,
+            "scalability": 5,
+            "weighted_score": 5.16
+          },
+          "final_score": 4.6425,
+          "strengths": [],
+          "weaknesses": [],
+          "assessment": "Overly verbose, template-like manager simulation that maintains character but lacks natural conversational flow and efficiency for production use.",
+          "specific_examples": []
+        }
+      ],
+      "overall_automated": {
+        "response_relevance": 2.5,
+        "specificity_score": 5.0,
+        "lexical_diversity": 5.0,
+        "repetition_penalty": 5.0,
+        "conciseness_score": 2.5,
+        "natural_flow_score": 2.5,
+        "hallucination_score": 5.0,
+        "automated_score": 4.125000000000001
+      },
+      "overall_llm_metrics": {
+        "contextual_understanding": 7.2,
+        "instruction_adherence": 7.6,
+        "conversational_naturalness": 5.0,
+        "empathy_tone": 6.4,
+        "actionability": 7.8,
+        "factual_accuracy": 8.0,
+        "robustness": 7.2,
+        "controllability": 7.6,
+        "latency": 3.6,
+        "cost_efficiency": 3.0,
+        "scalability": 5.6,
+        "weighted_score": 6.424000000000001
+      },
+      "overall_score": 4.29215,
+      "pairwise_wins": 1,
+      "pairwise_losses": 3,
+      "pairwise_ties": 1,
+      "pairwise_win_rate": 0.2,
+      "top_strengths": [
+        "High factual accuracy, minimal hallucinations (avg: 8.0/10)"
+      ],
+      "top_weaknesses": [
+        "Robotic or unnatural language patterns (avg: 5.0/10)",
+        "Tends toward generic, non-specific responses (avg: 5.0/10)",
+        "Uses AI-tell phrases frequently (avg: 2.5/10)"
+      ],
+      "deployment_recommendation": "NEEDS IMPROVEMENT",
+      "reasoning": "Moderate score (5.27/10) indicates significant gaps. Not recommended for production without improvements.",
+      "performance_by_type": {
+        "manager_intro": 4.8025,
+        "customer_interactions": 5.642500000000001,
+        "manager_debrief": 4.6425
+      },
+      "evaluated_at": "2025-10-24T12:46:16.028810",
+      "judge_model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0"
+    }
+  ],
+  "pairwise_comparisons": [
+    {
+      "model_a": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+      "model_b": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "winner": "model_b",
+      "confidence": 0.756,
+      "reasoning": "Model A won 2 phases, Model B won 3 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+      "model_b": "mistral.mistral-large-2407-v1:0",
+      "winner": "model_a",
+      "confidence": 0.782,
+      "reasoning": "Model A won 5 phases, Model B won 0 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+      "model_b": "meta.llama3-1-70b-instruct-v1:0",
+      "winner": "model_a",
+      "confidence": 0.784,
+      "reasoning": "Model A won 5 phases, Model B won 0 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+      "model_b": "openai.gpt-oss-120b-1:0",
+      "winner": "model_a",
+      "confidence": 0.796,
+      "reasoning": "Model A won 5 phases, Model B won 0 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+      "model_b": "openai.gpt-oss-20b-1:0",
+      "winner": "model_a",
+      "confidence": 0.8099999999999999,
+      "reasoning": "Model A won 5 phases, Model B won 0 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "model_b": "mistral.mistral-large-2407-v1:0",
+      "winner": "model_a",
+      "confidence": 0.8160000000000001,
+      "reasoning": "Model A won 5 phases, Model B won 0 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "model_b": "meta.llama3-1-70b-instruct-v1:0",
+      "winner": "model_a",
+      "confidence": 0.808,
+      "reasoning": "Model A won 5 phases, Model B won 0 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "model_b": "openai.gpt-oss-120b-1:0",
+      "winner": "model_a",
+      "confidence": 0.8240000000000001,
+      "reasoning": "Model A won 5 phases, Model B won 0 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "model_b": "openai.gpt-oss-20b-1:0",
+      "winner": "model_a",
+      "confidence": 0.8300000000000001,
+      "reasoning": "Model A won 5 phases, Model B won 0 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "mistral.mistral-large-2407-v1:0",
+      "model_b": "meta.llama3-1-70b-instruct-v1:0",
+      "winner": "model_b",
+      "confidence": 0.77,
+      "reasoning": "Model A won 2 phases, Model B won 3 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "mistral.mistral-large-2407-v1:0",
+      "model_b": "openai.gpt-oss-120b-1:0",
+      "winner": "model_b",
+      "confidence": 0.8160000000000001,
+      "reasoning": "Model A won 1 phases, Model B won 4 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "mistral.mistral-large-2407-v1:0",
+      "model_b": "openai.gpt-oss-20b-1:0",
+      "winner": "model_b",
+      "confidence": 0.79,
+      "reasoning": "Model A won 2 phases, Model B won 3 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "meta.llama3-1-70b-instruct-v1:0",
+      "model_b": "openai.gpt-oss-120b-1:0",
+      "winner": "model_b",
+      "confidence": 0.8160000000000001,
+      "reasoning": "Model A won 1 phases, Model B won 4 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "meta.llama3-1-70b-instruct-v1:0",
+      "model_b": "openai.gpt-oss-20b-1:0",
+      "winner": "model_a",
+      "confidence": 0.8160000000000001,
+      "reasoning": "Model A won 3 phases, Model B won 2 phases, 0 ties.",
+      "key_differences": []
+    },
+    {
+      "model_a": "openai.gpt-oss-120b-1:0",
+      "model_b": "openai.gpt-oss-20b-1:0",
+      "winner": "tie",
+      "confidence": 0.79,
+      "reasoning": "Model A won 2 phases, Model B won 2 phases, 1 ties.",
+      "key_differences": []
+    }
+  ],
+  "metadata": {
+    "assessment_type": "SOVA Assessment",
+    "judge_model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+    "evaluation_method": "LLM-as-a-Judge (70%) + Pairwise (30%)",
+    "llm_judge_breakdown": "50% G-Eval Metrics + 50% Custom Metrics",
+    "timestamp": "2025-10-24T12:55:52.349446"
+  }
+}

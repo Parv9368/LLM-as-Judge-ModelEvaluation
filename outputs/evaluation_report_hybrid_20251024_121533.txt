@@ -1,0 +1,302 @@
+================================================================================
+SOVA ASSESSMENT - EVALUATION REPORT
+LLM-as-a-Judge: 70% (G-Eval 50% + Custom 50%) | Pairwise: 30%
+================================================================================
+
+Total Models Evaluated: 6
+Average Score: 5.90/10
+Highest Score: 7.90/10
+Lowest Score: 4.29/10
+Score Range: 3.61 points
+
+Assessment Type: SOVA
+Evaluation Method: LLM-as-a-Judge + Pairwise
+Judge Model: us.anthropic.claude-sonnet-4-5-20250929-v1:0
+
+================================================================================
+MODEL RANKINGS
+================================================================================
+
+🥇 Rank 1: us.anthropic.claude-haiku-4-5-20251001-v1:0
+   Overall Score: 7.90/10
+   - LLM-as-a-Judge Score: 7.00/10 (70% weight)
+     • G-Eval Metrics: 5.50/10 (50%)
+     • Custom Metrics: 8.49/10 (50%)
+   - Pairwise Performance: 10.00/10 (30% weight)
+   Pairwise Record: 5W-0L-0T (Win Rate: 100.0%)
+   Recommendation: SUITABLE
+
+   📊 G-EVAL METRICS (LLM Judge):
+      • Response Relevance: 5.0/10
+      • Specificity Score: 7.5/10
+      • Lexical Diversity: 7.5/10
+      • Repetition Penalty: 2.5/10
+      • Conciseness Score: 7.5/10
+      • Natural Flow: 5.0/10
+      • Hallucination Check: 2.500
+
+   🎯 CUSTOM METRICS (LLM Judge):
+      Conversational Quality (50%):
+        • Context Understanding: 9.20/10
+        • Instruction Adherence: 9.80/10
+        • Naturalness: 8.60/10
+        • Empathy/Tone: 8.80/10
+        • Actionability: 8.40/10
+      Reliability & Control (30%):
+        • Factual Accuracy: 9.80/10
+        • Robustness: 8.60/10
+        • Controllability: 9.40/10
+      Operational (20%):
+        • Latency: 5.60/10
+        • Cost Efficiency: 4.80/10
+        • Scalability: 7.80/10
+
+   ✅ TOP STRENGTHS:
+      1. Excellent context tracking (avg: 9.2/10)
+      2. Natural, human-like conversations (avg: 8.6/10)
+      3. Strong empathy and appropriate tone (avg: 8.8/10)
+
+   ⚠️  TOP WEAKNESSES:
+      1. Uses AI-tell phrases frequently (avg: 5.0/10)
+
+--------------------------------------------------------------------------------
+
+🥈 Rank 2: us.anthropic.claude-sonnet-4-5-20250929-v1:0
+   Overall Score: 7.44/10
+   - LLM-as-a-Judge Score: 7.20/10 (70% weight)
+     • G-Eval Metrics: 5.75/10 (50%)
+     • Custom Metrics: 8.66/10 (50%)
+   - Pairwise Performance: 8.00/10 (30% weight)
+   Pairwise Record: 4W-1L-0T (Win Rate: 80.0%)
+   Recommendation: SUITABLE
+
+   📊 G-EVAL METRICS (LLM Judge):
+      • Response Relevance: 5.0/10
+      • Specificity Score: 7.5/10
+      • Lexical Diversity: 5.0/10
+      • Repetition Penalty: 5.0/10
+      • Conciseness Score: 7.5/10
+      • Natural Flow: 5.0/10
+      • Hallucination Check: 5.000
+
+   🎯 CUSTOM METRICS (LLM Judge):
+      Conversational Quality (50%):
+        • Context Understanding: 8.80/10
+        • Instruction Adherence: 9.80/10
+        • Naturalness: 8.40/10
+        • Empathy/Tone: 8.60/10
+        • Actionability: 8.60/10
+      Reliability & Control (30%):
+        • Factual Accuracy: 9.80/10
+        • Robustness: 8.60/10
+        • Controllability: 9.60/10
+      Operational (20%):
+        • Latency: 6.80/10
+        • Cost Efficiency: 6.60/10
+        • Scalability: 8.20/10
+
+   ✅ TOP STRENGTHS:
+      1. Excellent context tracking (avg: 8.8/10)
+      2. Natural, human-like conversations (avg: 8.4/10)
+      3. Strong empathy and appropriate tone (avg: 8.6/10)
+
+   ⚠️  TOP WEAKNESSES:
+      1. Uses AI-tell phrases frequently (avg: 5.0/10)
+
+--------------------------------------------------------------------------------
+
+🥉 Rank 3: meta.llama3-1-70b-instruct-v1:0
+   Overall Score: 5.78/10
+   - LLM-as-a-Judge Score: 6.54/10 (70% weight)
+     • G-Eval Metrics: 5.25/10 (50%)
+     • Custom Metrics: 7.82/10 (50%)
+   - Pairwise Performance: 4.00/10 (30% weight)
+   Pairwise Record: 2W-3L-0T (Win Rate: 40.0%)
+   Recommendation: SUITABLE
+
+   📊 G-EVAL METRICS (LLM Judge):
+      • Response Relevance: 5.0/10
+      • Specificity Score: 5.0/10
+      • Lexical Diversity: 5.0/10
+      • Repetition Penalty: 5.0/10
+      • Conciseness Score: 7.5/10
+      • Natural Flow: 5.0/10
+      • Hallucination Check: 5.000
+
+   🎯 CUSTOM METRICS (LLM Judge):
+      Conversational Quality (50%):
+        • Context Understanding: 8.20/10
+        • Instruction Adherence: 9.00/10
+        • Naturalness: 7.20/10
+        • Empathy/Tone: 7.20/10
+        • Actionability: 8.00/10
+      Reliability & Control (30%):
+        • Factual Accuracy: 9.20/10
+        • Robustness: 8.00/10
+        • Controllability: 8.80/10
+      Operational (20%):
+        • Latency: 5.80/10
+        • Cost Efficiency: 5.60/10
+        • Scalability: 7.80/10
+
+   ✅ TOP STRENGTHS:
+      1. Excellent context tracking (avg: 8.2/10)
+      2. High factual accuracy, minimal hallucinations (avg: 9.2/10)
+
+   ⚠️  TOP WEAKNESSES:
+      1. Tends toward generic, non-specific responses (avg: 5.0/10)
+      2. Uses AI-tell phrases frequently (avg: 5.0/10)
+
+--------------------------------------------------------------------------------
+
+   Rank 4: openai.gpt-oss-120b-1:0
+   Overall Score: 5.33/10
+   - LLM-as-a-Judge Score: 5.90/10 (70% weight)
+     • G-Eval Metrics: 4.50/10 (50%)
+     • Custom Metrics: 7.29/10 (50%)
+   - Pairwise Performance: 4.00/10 (30% weight)
+   Pairwise Record: 2W-2L-1T (Win Rate: 40.0%)
+   Recommendation: NEEDS IMPROVEMENT
+
+   📊 G-EVAL METRICS (LLM Judge):
+      • Response Relevance: 5.0/10
+      • Specificity Score: 5.0/10
+      • Lexical Diversity: 5.0/10
+      • Repetition Penalty: 2.5/10
+      • Conciseness Score: 5.0/10
+      • Natural Flow: 5.0/10
+      • Hallucination Check: 2.500
+
+   🎯 CUSTOM METRICS (LLM Judge):
+      Conversational Quality (50%):
+        • Context Understanding: 8.40/10
+        • Instruction Adherence: 8.40/10
+        • Naturalness: 6.20/10
+        • Empathy/Tone: 7.40/10
+        • Actionability: 8.60/10
+      Reliability & Control (30%):
+        • Factual Accuracy: 9.20/10
+        • Robustness: 8.00/10
+        • Controllability: 8.20/10
+      Operational (20%):
+        • Latency: 4.00/10
+        • Cost Efficiency: 3.40/10
+        • Scalability: 6.00/10
+
+   ✅ TOP STRENGTHS:
+      1. Excellent context tracking (avg: 8.4/10)
+      2. High factual accuracy, minimal hallucinations (avg: 9.2/10)
+
+   ⚠️  TOP WEAKNESSES:
+      1. Tends toward generic, non-specific responses (avg: 5.0/10)
+      2. Uses AI-tell phrases frequently (avg: 5.0/10)
+
+--------------------------------------------------------------------------------
+
+   Rank 5: mistral.mistral-large-2407-v1:0
+   Overall Score: 4.65/10
+   - LLM-as-a-Judge Score: 6.65/10 (70% weight)
+     • G-Eval Metrics: 5.62/10 (50%)
+     • Custom Metrics: 7.67/10 (50%)
+   - Pairwise Performance: 0.00/10 (30% weight)
+   Pairwise Record: 0W-5L-0T (Win Rate: 0.0%)
+   Recommendation: SUITABLE
+
+   📊 G-EVAL METRICS (LLM Judge):
+      • Response Relevance: 7.5/10
+      • Specificity Score: 5.0/10
+      • Lexical Diversity: 7.5/10
+      • Repetition Penalty: 2.5/10
+      • Conciseness Score: 10.0/10
+      • Natural Flow: 5.0/10
+      • Hallucination Check: 2.500
+
+   🎯 CUSTOM METRICS (LLM Judge):
+      Conversational Quality (50%):
+        • Context Understanding: 7.80/10
+        • Instruction Adherence: 8.40/10
+        • Naturalness: 6.40/10
+        • Empathy/Tone: 6.80/10
+        • Actionability: 7.60/10
+      Reliability & Control (30%):
+        • Factual Accuracy: 9.20/10
+        • Robustness: 7.80/10
+        • Controllability: 8.60/10
+      Operational (20%):
+        • Latency: 7.20/10
+        • Cost Efficiency: 6.40/10
+        • Scalability: 7.60/10
+
+   ✅ TOP STRENGTHS:
+      1. Excellent context tracking (avg: 7.8/10)
+      2. High factual accuracy, minimal hallucinations (avg: 9.2/10)
+      3. Rich vocabulary and varied expressions (avg: 7.5/10)
+
+   ⚠️  TOP WEAKNESSES:
+      1. Tends toward generic, non-specific responses (avg: 5.0/10)
+      2. Uses AI-tell phrases frequently (avg: 5.0/10)
+
+--------------------------------------------------------------------------------
+
+   Rank 6: openai.gpt-oss-20b-1:0
+   Overall Score: 4.29/10
+   - LLM-as-a-Judge Score: 5.27/10 (70% weight)
+     • G-Eval Metrics: 4.13/10 (50%)
+     • Custom Metrics: 6.42/10 (50%)
+   - Pairwise Performance: 2.00/10 (30% weight)
+   Pairwise Record: 1W-3L-1T (Win Rate: 20.0%)
+   Recommendation: NEEDS IMPROVEMENT
+
+   📊 G-EVAL METRICS (LLM Judge):
+      • Response Relevance: 2.5/10
+      • Specificity Score: 5.0/10
+      • Lexical Diversity: 5.0/10
+      • Repetition Penalty: 5.0/10
+      • Conciseness Score: 2.5/10
+      • Natural Flow: 2.5/10
+      • Hallucination Check: 5.000
+
+   🎯 CUSTOM METRICS (LLM Judge):
+      Conversational Quality (50%):
+        • Context Understanding: 7.20/10
+        • Instruction Adherence: 7.60/10
+        • Naturalness: 5.00/10
+        • Empathy/Tone: 6.40/10
+        • Actionability: 7.80/10
+      Reliability & Control (30%):
+        • Factual Accuracy: 8.00/10
+        • Robustness: 7.20/10
+        • Controllability: 7.60/10
+      Operational (20%):
+        • Latency: 3.60/10
+        • Cost Efficiency: 3.00/10
+        • Scalability: 5.60/10
+
+   ✅ TOP STRENGTHS:
+      1. High factual accuracy, minimal hallucinations (avg: 8.0/10)
+
+   ⚠️  TOP WEAKNESSES:
+      1. Robotic or unnatural language patterns (avg: 5.0/10)
+      2. Tends toward generic, non-specific responses (avg: 5.0/10)
+      3. Uses AI-tell phrases frequently (avg: 2.5/10)
+
+--------------------------------------------------------------------------------
+
+================================================================================
+KEY INSIGHTS
+================================================================================
+
+🏆 OVERALL WINNER: us.anthropic.claude-haiku-4-5-20251001-v1:0
+   Final Score: 7.90/10
+   Pairwise Win Rate: 100.0%
+
+📊 EVALUATION METHODOLOGY:
+   • LLM-as-a-Judge (70% of final score):
+     - G-Eval Metrics (50%): Chain-of-thought evaluation across 7 dimensions
+     - Custom Metrics (50%): Calibrated evaluation across 11 metrics
+   • Pairwise Comparisons (30% of final score): Head-to-head matchups
+   • Final Score: 70% LLM Judge + 30% Pairwise Performance
+
+================================================================================
+END OF REPORT
+================================================================================
